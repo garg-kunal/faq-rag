@@ -1,0 +1,44 @@
+{
+    "mainEntity": [
+        {
+            "name": "What is a RAG pipeline?",
+            "text": "A RAG (Retrieval-Augmented Generation) pipeline combines information retrieval with text generation. It retrieves relevant documents from a knowledge base and uses them as context for a Large Language Model (LLM) to generate accurate answers."
+        },
+        {
+            "name": "How do I install Python packages?",
+            "text": "You can install Python packages using pip, the package installer for Python. Run the command 'pip install package_name' in your terminal or command prompt. For example, 'pip install requests' installs the requests library."
+        },
+        {
+            "name": "What is the difference between SQL and NoSQL databases?",
+            "text": "SQL databases are relational, table-based, and use structured query language for defining and manipulating data. NoSQL databases are non-relational, can be document-based, key-value, graph, or wide-column stores, and are better suited for unstructured data and horizontal scaling."
+        },
+        {
+            "name": "How do I reset my password?",
+            "text": "To reset your password, click on the 'Forgot Password' link on the login page. Enter your registered email address, and you will receive a link to create a new password. Follow the instructions in the email to complete the process."
+        },
+        {
+            "name": "What are the system requirements for running Docker?",
+            "text": "Docker requires a 64-bit operating system (Windows 10/11, macOS, or Linux), virtualization support enabled in BIOS, at least 4GB of RAM, and approximately 10GB of free disk space. Docker Desktop is the recommended installation method for most users."
+        },
+        {
+            "name": "Can I use this service for free?",
+            "text": "Yes, we offer a free tier with limited features and usage quotas. For advanced features, higher limits, and priority support, you can upgrade to one of our paid plans. Check our pricing page for detailed information."
+        },
+        {
+            "name": "How do I contact customer support?",
+            "text": "You can contact customer support via email at support@example.com, through our live chat feature available on the website during business hours, or by submitting a ticket through your account dashboard."
+        },
+        {
+            "name": "What is machine learning?",
+            "text": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves."
+        },
+        {
+            "name": "How do I create a virtual environment in Python?",
+            "text": "To create a virtual environment in Python, use the venv module. Run 'python -m venv myenv' in your terminal. To activate it, on Windows use 'myenv\\Scripts\\activate', and on macOS/Linux use 'source myenv/bin/activate'."
+        },
+        {
+            "name": "What is the refund policy?",
+            "text": "We offer a 30-day money-back guarantee for all paid plans. If you are not satisfied with our service, contact support within 30 days of your purchase to request a full refund. No questions asked."
+        }
+    ]
+}
